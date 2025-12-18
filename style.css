@@ -1,0 +1,390 @@
+/* --- Сброс стилей --- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Podkova', serif; /* Шрифт как в сказке */
+    background-color: #2e1e11;
+    overflow-x: hidden;
+}
+
+/* --- Шрифты --- */
+h1, h2, .welcome-text {
+    font-family: 'Ruslan Display', cursive; /* Старорусский стиль заголовков */
+    text-transform: uppercase;
+}
+
+/* --- ВЕРХНЯЯ ЧАСТЬ (Обои с узором) --- */
+.top-section, .bottom-section {
+    background-color: #f3e5ab; /* Цвет пергамента */
+    background-image: radial-gradient(#dccbb6 20%, transparent 20%);
+    background-size: 20px 20px; /* Имитация узора обоев */
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Логотип-табличка */
+.wooden-sign {
+    background: linear-gradient(to bottom, #8b5a2b, #5c3a1e);
+    border: 3px solid #3e2714;
+    border-radius: 10px;
+    padding: 15px 30px;
+    color: #ffd700;
+    text-shadow: 2px 2px 0 #000;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.5);
+    transform: rotate(-2deg);
+}
+.wooden-sign span { display: block; font-size: 1.2rem; color: #deb887; }
+.wooden-sign h1 { font-size: 2.5rem; margin: 0; line-height: 1; }
+
+/* Приветственный текст */
+.welcome-text {
+    font-size: 2.5rem;
+    color: #4b3621;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    flex: 1;
+}
+
+.hut-img { width: 120px; filter: drop-shadow(5px 5px 5px rgba(0,0,0,0.4)); }
+
+/* --- КРУЖЕВО (Разделитель) --- */
+.lace-border {
+    height: 30px;
+    background: #f3e5ab;
+    /* Создаем зубчики кружева с помощью градиента */
+    background-image: radial-gradient(circle, transparent 50%, #f3e5ab 50%);
+    background-size: 20px 20px;
+    position: relative;
+    margin-bottom: -15px; /* Наложение на дерево */
+    z-index: 5;
+}
+
+/* --- ДЕРЕВЯННЫЙ ФОН --- */
+.wood-background {
+    /* Генерация текстуры досок с помощью CSS */
+    background-color: #5c3a1e;
+    background-image: repeating-linear-gradient(90deg, 
+        #5c3a1e 0px, 
+        #6f4e37 10px, 
+        #5c3a1e 105px, 
+        #3e2714 106px /* Щели между досками */
+    );
+    padding: 40px 20px;
+    position: relative;
+    box-shadow: inset 0 0 100px #000;
+}
+
+/* --- НАВИГАЦИЯ (На веревке) --- */
+.rope-nav {
+    text-align: center;
+    position: relative;
+    margin-bottom: 20px;
+    z-index: 10;
+}
+
+.rope {
+    height: 4px;
+    background: #8b4513;
+    width: 80%;
+    margin: 0 auto;
+    box-shadow: 0 2px 2px rgba(0,0,0,0.5);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: -12px; /* Подтягиваем кнопки к веревке */
+}
+
+.wood-btn {
+    display: inline-block;
+    background: linear-gradient(#b08d55, #8b5a2b);
+    color: #2e1e11;
+    padding: 10px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #3e2714;
+    border-radius: 5px;
+    box-shadow: 0 4px 5px rgba(0,0,0,0.6);
+    text-transform: uppercase;
+    position: relative;
+}
+/* Эффект "висения" на веревке */
+.wood-btn::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    width: 2px;
+    height: 10px;
+    background: #a0522d;
+    transform: translateX(-50%);
+}
+
+.wood-btn:hover {
+    background: linear-gradient(#c2a06a, #a06e3d);
+    color: #000;
+}
+
+/* --- СЕТКА КОНТЕНТА --- */
+.content-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto 40px auto;
+    flex-wrap: wrap;
+}
+
+/* --- СВИТКИ (Бумага) --- */
+.scroll-paper {
+    background-color: #fdf5e6;
+    width: 250px;
+    padding: 40px 20px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    font-size: 1.1rem;
+    color: #3e2714;
+}
+
+/* Верхний и нижний рулон свитка */
+.scroll-roll {
+    position: absolute;
+    left: -10px;
+    right: -10px;
+    height: 25px;
+    background: linear-gradient(to right, #deb887, #fdf5e6 20%, #fdf5e6 80%, #deb887);
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.4);
+}
+.scroll-roll.top { top: -10px; }
+.scroll-roll.bottom { bottom: -10px; }
+
+/* Повороты для естественности */
+.rotate-left { transform: rotate(-2deg); }
+.rotate-right { transform: rotate(2deg); }
+
+.dashed-line {
+    border: 0;
+    border-top: 2px dashed #8b4513;
+    margin: 15px 0;
+}
+
+/* --- ДЕРЕВЯННЫЕ РАМКИ --- */
+.wood-frame {
+    padding: 15px;
+    background: url('https://www.transparenttextures.com/patterns/wood-pattern.png'), #5c3a1e; /* Текстура */
+    border: 1px solid #2e1e11;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.6), inset 2px 2px 5px rgba(0,0,0,0.5);
+    border-radius: 5px;
+    /* Создание эффекта рамы через border */
+    border-top: 10px solid #6f4e37;
+    border-left: 10px solid #5c3a1e;
+    border-right: 10px solid #5c3a1e;
+    border-bottom: 10px solid #3e2714;
+}
+
+.wood-frame img {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: 250px;
+    object-fit: cover;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+}
+
+.main-image img {
+    height: 300px;
+    max-width: 450px;
+}
+
+/* --- ПОДВАЛ --- */
+.footer-decor { font-size: 3rem; color: #8b4513; }
+.social-icons { margin: 15px 0; display: flex; justify-content: center; gap: 10px; }
+.wood-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: #5c3a1e;
+    color: #deb887;
+    border-radius: 50%;
+    text-decoration: none;
+    border: 2px solid #deb887;
+    font-weight: bold;
+}
+.copyright { color: #5c3a1e; font-size: 0.9rem; margin-top: 10px; }
+
+/* Адаптивность для мобильных */
+@media (max-width: 768px) {
+    .header-content { flex-direction: column; gap: 20px; }
+    .content-grid { flex-direction: column; }
+    .wood-frame img { max-width: 100%; }
+    .nav-links { flex-wrap: wrap; }
+}
+/* Стили для таблицы меню */
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+.menu-table td {
+    padding: 10px 0;
+    border-bottom: 1px dashed #8b4513; /* Пунктирная линия между блюдами */
+    font-size: 1.1rem;
+}
+.menu-price {
+    text-align: right;
+    font-weight: bold;
+    color: #a52a2a;
+}
+.menu-category-title {
+    font-family: 'Ruslan Display', cursive;
+    color: #8b4513;
+    font-size: 1.8rem;
+    text-align: center;
+    margin: 20px 0 10px 0;
+}
+
+/* Сетка для галереи */
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.gallery-grid .wood-frame {
+    width: 300px; /* Фиксированный размер для плитки */
+    height: 250px;
+}
+.gallery-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Стили для формы (Контакты) */
+.contact-form input, 
+.contact-form textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #8b4513;
+    padding: 10px;
+    font-family: 'Podkova', serif;
+    font-size: 1.1rem;
+    color: #2e1e11;
+    margin-bottom: 20px;
+}
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #a0522d;
+    opacity: 0.7;
+}
+.contact-form button {
+    width: 100%;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+/* Заголовки категорий с тильдами ~ */
+.menu-category-title {
+    font-family: 'Ruslan Display', cursive;
+    color: #8b4513; /* Цвет седла */
+    font-size: 2rem;
+    text-align: center;
+    margin: 30px 0 20px 0;
+    text-shadow: 1px 1px 0px rgba(255,255,255,0.5);
+}
+
+/* Строка меню (ссылка) */
+.menu-item-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none; /* Убираем подчеркивание ссылки */
+    padding: 12px 0;
+    border-bottom: 1px dashed #8b4513; /* Пунктирная линия как на скрине */
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Эффект при наведении (выбор позиции) */
+.menu-item-link:hover {
+    background-color: rgba(139, 69, 19, 0.1); /* Легкое затемнение */
+    padding-left: 10px; /* Сдвиг текста вправо */
+    padding-right: 10px;
+    border-radius: 5px;
+    border-bottom-style: solid; /* Линия становится сплошной */
+}
+
+/* Название блюда */
+.menu-item-name {
+    font-family: 'Podkova', serif;
+    font-size: 1.2rem;
+    color: #4b3621;
+}
+
+/* Цена */
+.menu-item-price {
+    font-family: 'Podkova', serif;
+    font-weight: 700;
+    color: #a52a2a; /* Красновато-коричневый */
+    font-size: 1.2rem;
+}
+
+/* --- СТИЛИ ДЛЯ КАРТОЧКИ ТОВАРА (Отдельная страница) --- */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.product-image-frame {
+    width: 100%;
+    max-width: 400px;
+    border: 8px solid #deb887;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+
+.product-image-frame img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.product-description {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #8b4513;
+    color: #ffd700;
+    padding: 10px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+.back-btn:hover { background: #a0522d; }

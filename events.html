@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>События - Кафе Сказка</title>
+    <link href="https://fonts.googleapis.com/css2?family=Podkova:wght@400;700&family=Ruslan+Display&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- ДОПОЛНИТЕЛЬНЫЕ СТИЛИ ДЛЯ УВЕЛИЧЕНИЯ РАЗМЕРА -->
+    <style>
+        /* Делаем карточки-свитки шире */
+        .big-scroll {
+            width: 400px !important; /* Увеличили ширину */
+            padding: 40px 30px;      /* Добавили больше отступов внутри */
+            margin: 20px;            /* Отступ между карточками */
+        }
+
+        /* Увеличиваем заголовок события */
+        .big-scroll h3 {
+            font-size: 2.2rem;       /* Крупный заголовок */
+            margin-bottom: 15px;
+            color: #8b4513;
+            font-family: 'Ruslan Display', cursive;
+        }
+
+        /* Увеличиваем основной текст */
+        .big-scroll p {
+            font-size: 1.3rem;       /* Крупный текст описания */
+            line-height: 1.5;
+        }
+
+        /* Увеличиваем размер даты/времени */
+        .event-time {
+            font-size: 1.4rem !important; 
+            color: #a52a2a; 
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <header class="top-section">
+        <div class="header-content">
+            <div class="logo-container"><div class="wooden-sign"><span>Кафе</span><h1>Сказка</h1></div></div>
+            <div class="welcome-text">Потехи да гуляния</div>
+            <div class="hut-container"><img src="https://cdn-icons-png.flaticon.com/512/2205/2205307.png" alt="Избушка" class="hut-img"></div>
+        </div>
+    </header>
+    <div class="lace-border"></div>
+
+    <nav class="rope-nav">
+        <div class="rope"></div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="wood-btn">Главная</a></li>
+            <li><a href="menu.html" class="wood-btn">Меню</a></li>
+            <li><a href="about.html" class="wood-btn">О нас</a></li>
+            <li><a href="gallery.html" class="wood-btn">Галерея</a></li>
+            <li><a href="events.html" class="wood-btn" style="color:#2e1e11; background:#deb887;">События</a></li>
+            <li><a href="contact.html" class="wood-btn">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <main class="wood-background">
+        <div class="content-grid">
+            <!-- Событие 1 -->
+            <!-- Добавлен класс "big-scroll" для увеличения размера -->
+            <div class="scroll-paper rotate-left big-scroll">
+                <div class="scroll-body">
+                    <h3>Вечер Сказок</h3>
+                    <span class="event-time">Каждую Пятницу, 19:00</span>
+                    <p>Чтение былин под гусли. Горячий сбитень всем гостям в подарок! Приходите всей семьей слушать предания старины глубокой.</p>
+                </div>
+                <div class="scroll-roll top"></div>
+                <div class="scroll-roll bottom"></div>
+            </div>
+
+            <!-- Событие 2 -->
+            <div class="scroll-paper rotate-right big-scroll">
+                <div class="scroll-body">
+                    <h3>Мастер-класс "Пряник"</h3>
+                    <span class="event-time">Суббота, 14:00</span>
+                    <p>Учим деток и взрослых расписывать имбирные пряники цветной глазурью. Сладко, весело и можно сразу съесть!</p>
+                </div>
+                <div class="scroll-roll top"></div>
+                <div class="scroll-roll bottom"></div>
+            </div>
+
+            <!-- Событие 3 -->
+            <div class="scroll-paper rotate-left big-scroll">
+                <div class="scroll-body">
+                    <h3>Турнир "Богатыри"</h3>
+                    <span class="event-time">Воскресенье, 16:00</span>
+                    <p>Настольные игры для всей дружины. Состязания на смекалку и удачу. Главный приз победителю турнира — фирменный пирог!</p>
+                </div>
+                <div class="scroll-roll top"></div>
+                <div class="scroll-roll bottom"></div>
+            </div>
+        </div>
+    </main>
+
+    <div class="lace-border"></div>
+    <footer class="bottom-section"><p class="copyright">© 2025 Кафе Сказка.</p></footer>
+
+</body>
+</html>
